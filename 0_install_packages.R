@@ -2,13 +2,21 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
   install.packages("BiocManager")
 
 cran_pkgs <- c(
-  "Seurat", "dplyr", "ggplot2", "ggrepel",
-  "tidyverse", "symphony", "ggpubr",
-  "patchwork", "grid", "data.table"
+  "Seurat", 
+  "dplyr", 
+  "ggplot2", 
+  "ggrepel",
+  "tidyverse", 
+  "symphony", 
+  "ggpubr",
+  "patchwork", 
+  "grid", 
+  "data.table"
 )
 
 bioc_pkgs <- c(
-  "biomaRt", "AUCell"
+  "biomaRt", 
+  "AUCell"
 )
 
 for (pkg in cran_pkgs) {
